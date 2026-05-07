@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Workshop Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="wrapper">
+    <div class="card">
+        <h2>🎓 Workshop Registration</h2>
+
+        <!-- User Details -->
+        <div class="input-group">
+            <input type="text" id="name" required>
+            <label>Full Name</label>
+        </div>
+
+        <div class="input-group">
+            <input type="email" id="email" required>
+            <label>Email Address</label>
+        </div>
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <button class="tab active" data-tab="card">💳 Credit Card</button>
+            <button class="tab" data-tab="net">🏦 Net Banking</button>
+        </div>
+
+        <!-- Credit Card -->
+        <div class="payment-section active" id="card">
+            <div class="card-visual">
+                <p class="chip"></p>
+                <p class="number">**** **** **** 1234</p>
+                <div class="card-bottom">
+                    <span>Card Holder</span>
+                    <span>12/26</span>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <input type="text" required>
+                <label>Card Number</label>
+            </div>
+
+            <div class="row">
+                <div class="input-group">
+                    <input type="text" required>
+                    <label>Expiry</label>
+                </div>
+                <div class="input-group">
+                    <input type="text" required>
+                    <label>CVV</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Net Banking -->
+        <div class="payment-section" id="net">
+            <div class="input-group">
+                <input type="text" required>
+                <label>Bank Name</label>
+            </div>
+
+            <div class="input-group">
+                <input type="text" required>
+                <label>Account Number</label>
+            </div>
+        </div>
+
+        <button id="submitBtn">✨ Pay & Register</button>
+
+        <p class="success" id="successMsg">🎉 Registration Successful!</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
